@@ -1,19 +1,5 @@
 [
   {
-    "target_timestamp_utc": "2026-11-28T16:00:00Z",
-    "ap30": 15.1,
-    "lower": 11.1,
-    "upper": 19.9,
-    "status": "ok"
-  },
-  {
-    "target_timestamp_utc": "2026-11-28T16:30:00Z",
-    "ap30": 0,
-    "lower": 0,
-    "upper": 0,
-    "status": null
-  },
-  {
     "target_timestamp_utc": "2026-11-28T17:00:00Z",
     "ap30": 17.2,
     "lower": 12.2,
@@ -676,6 +662,20 @@
     "ap30": 5.3,
     "lower": 3.7,
     "upper": 6.9,
+    "status": "ok"
+  },
+  {
+    "target_timestamp_utc": "2026-11-30T16:30:00Z",
+    "ap30": 0,
+    "lower": 0,
+    "upper": 0,
+    "status": null
+  },
+  {
+    "target_timestamp_utc": "2026-11-30T17:00:00Z",
+    "ap30": 6.5,
+    "lower": 4.8,
+    "upper": 8.1,
     "status": "ok"
   }
 ]
