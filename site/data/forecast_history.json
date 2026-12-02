@@ -1,33 +1,5 @@
 [
   {
-    "target_timestamp_utc": "2026-11-30T05:00:00Z",
-    "ap30": 0,
-    "lower": 0,
-    "upper": 0,
-    "status": null
-  },
-  {
-    "target_timestamp_utc": "2026-11-30T05:30:00Z",
-    "ap30": 0,
-    "lower": 0,
-    "upper": 0,
-    "status": null
-  },
-  {
-    "target_timestamp_utc": "2026-11-30T06:00:00Z",
-    "ap30": 7.1,
-    "lower": 5.3,
-    "upper": 8.6,
-    "status": "ok"
-  },
-  {
-    "target_timestamp_utc": "2026-11-30T06:30:00Z",
-    "ap30": 0,
-    "lower": 0,
-    "upper": 0,
-    "status": null
-  },
-  {
     "target_timestamp_utc": "2026-11-30T07:00:00Z",
     "ap30": 6.1,
     "lower": 4.6,
@@ -676,6 +648,34 @@
     "ap30": 5.6,
     "lower": 3.5,
     "upper": 7.4,
+    "status": "ok"
+  },
+  {
+    "target_timestamp_utc": "2026-12-02T05:30:00Z",
+    "ap30": 0,
+    "lower": 0,
+    "upper": 0,
+    "status": null
+  },
+  {
+    "target_timestamp_utc": "2026-12-02T06:00:00Z",
+    "ap30": 0,
+    "lower": 0,
+    "upper": 0,
+    "status": null
+  },
+  {
+    "target_timestamp_utc": "2026-12-02T06:30:00Z",
+    "ap30": 0,
+    "lower": 0,
+    "upper": 0,
+    "status": null
+  },
+  {
+    "target_timestamp_utc": "2026-12-02T07:00:00Z",
+    "ap30": 5.2,
+    "lower": 3.5,
+    "upper": 6.8,
     "status": "ok"
   }
 ]
